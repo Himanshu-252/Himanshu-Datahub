@@ -1,5 +1,5 @@
 # Hi 👋 I'm Himanshu Sharma
-🎯Data Analyst | MIS Analyst | Data Analyst | Finance & Marketing Intelligence
+🎯Data Analyst | MIS Analyst | Finance & Marketing Intelligence
 
 📊Leveraging Technical Data (BCA) and Business Strategy (MBA) to drive ROI and Growth
 
